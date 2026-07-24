@@ -4,7 +4,6 @@
 
 Internship: AI/ML Internship — ITSimplera Solutions
 Name: Alina Bukhari | Reg. No: AIMLB01-1688
-Submission Deadline: Friday, 24 July 2026
 
 ---
 
@@ -108,9 +107,3 @@ Then open `notebooks/week4_clustering.ipynb` in Jupyter / Google Colab and run a
 ## Tech Stack
 
 `numpy` · `pandas` · `matplotlib` · `seaborn` · `scikit-learn` (`KMeans`, `AgglomerativeClustering`, `StandardScaler`, `silhouette_score`) · `scipy` (`linkage`, `dendrogram`) · `kneed` (`KneeLocator`)
-
-## Author
-
-**Alina Bukhari**
-Reg. No: AIMLB01-1688
-AI/ML Internship — ITSimplera Solutions
